@@ -1,14 +1,24 @@
 # How AI Works: From Machine Learning to Large Language Models
 
 [![Open in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BoyAomGame/ai_notebook/blob/main/how_ai_works.ipynb)
+[![เปิดฉบับภาษาไทยใน Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BoyAomGame/ai_notebook/blob/main/how_ai_works_th.ipynb)
 
 An executable, intuition-first course explaining how machine learning grows from simple linear models into neural networks, computer vision systems, transformers, and large language models.
 
-The course is contained in one Jupyter notebook and is intended for readers who already know basic Python. It uses real public datasets downloaded from their internet sources; no API key, paid service, or generated training dataset is required.
+Each language edition is contained in one Jupyter notebook and is intended for readers who already know basic Python. It uses real public datasets downloaded from their internet sources; no API key, paid service, or generated training dataset is required.
+
+## Notebook languages
+
+| Language | Notebook |
+|---|---|
+| English | [`how_ai_works.ipynb`](how_ai_works.ipynb) |
+| ภาษาไทย | [`how_ai_works_th.ipynb`](how_ai_works_th.ipynb) |
+
+The Thai edition translates all lessons and code comments while preserving the executable Python code from the English edition.
 
 ## Start learning
 
-The easiest option is to click **Open in Google Colab** above, then select:
+The easiest option is to click the Google Colab badge for your preferred language, then select:
 
 1. **Runtime > Change runtime type**
 2. Choose a **T4 GPU** when available
